@@ -65,6 +65,7 @@ Purpose
 Data cleansing, validation, and transformation.
 
 Data Quality Checks
+
 ✅ Null Value Validation
 
 ✅ Duplicate Record Detection
@@ -149,6 +150,7 @@ Analytics Table Refresh
 Dashboard Updates
 
 📈 Dashboard Features
+
 The AI/BI Dashboard includes:
 
 ✅ Production KPI Monitoring
@@ -177,25 +179,6 @@ Workflow Orchestration
 Manufacturing Analytics
 AI/BI Dashboard Development
 
-📁 Repository Structure
-manufacturing-production-quality-analytics/
-│
-├── datasets/
-│
-├── bronze_layer/
-│
-├── silver_layer/
-│
-├── gold_layer/
-│
-├── workflows/
-│
-├── dashboards/
-│
-├── notebooks/
-│
-└── README.md
-
 🔮 Future Enhancements
 Real-time streaming analytics
 Predictive maintenance models
@@ -204,6 +187,7 @@ Advanced quality forecasting
 Automated alerting system
 
 👨‍💻 Author
+
 Rakesh Challa
 
 Aspiring Data Engineer passionate about building scalable data pipelines and transforming raw data into meaningful business insights.
