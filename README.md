@@ -1,5 +1,7 @@
 🏭 Manufacturing Production & Quality Analytics
+
 End-to-End Data Engineering Project using Databricks, PySpark, Delta Lake & Medallion Architecture
+
 📌 Project Overview
 This project demonstrates an end-to-end Data Engineering pipeline that processes manufacturing production and quality data using Databricks and PySpark. The solution implements the Medallion Architecture (Bronze, Silver, and Gold layers) to transform raw operational data into business-ready analytics.
 
